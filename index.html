@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tiny Home Partner Desk | Find Your Tiny Home</title>
+
+<meta name="description" content="Discover tiny home designs and connect with trusted US tiny home manufacturers.">
+
+<style>
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  color: #26352e;
+
+  background: #faf9f5;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #ffffff;
+
+  padding: 20px 7%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  border-bottom: 1px solid #e8e5dc;
+
+}
+
+.logo {
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  color: #315b43;
+
+}
+
+nav a {
+
+  text-decoration: none;
+
+  color: #333;
+
+  margin: 0 10px;
+
+  font-size: 14px;
+
+}
+
+.hero {
+
+  min-height: 480px;
+
+  padding: 90px 8%;
+
+  display: flex;
+
+  align-items: center;
+
+  background:
+
+  linear-gradient(90deg, rgba(20,35,27,.85), rgba(20,35,27,.25)),
+
+  url('https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1800&q=85') center/cover;
+
+  color: white;
+
+}
+
+.hero-content {
+
+  max-width: 650px;
+
+}
+
+.hero h1 {
+
+  font-size: 48px;
+
+  line-height: 1.15;
+
+  margin-bottom: 20px;
+
+}
+
+.hero p {
+
+  font-size: 18px;
+
+  margin-bottom: 28px;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  background: #d5a85c;
+
+  color: #17251d;
+
+  padding: 13px 25px;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+}
+
+section {
+
+  padding: 65px 8%;
+
+}
+
+.section-title {
+
+  text-align: center;
+
+  font-size: 32px;
+
+  margin-bottom: 15px;
+
+  color: #315b43;
+
+}
+
+.section-subtitle {
+
+  text-align: center;
+
+  color: #777;
+
+  margin-bottom: 35px;
+
+}
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+
+  gap: 24px;
+
+}
+
+.card {
+
+  background: white;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  border: 1px solid #e9e6df;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,.04);
+
+}
+
+.card img {
+
+  width: 100%;
+
+  height: 200px;
+
+  object-fit: cover;
+
+}
+
+.card-content {
+
+  padding: 22px;
+
+}
+
+.card h3 {
+
+  color: #315b43;
+
+  margin-bottom: 10px;
+
+}
+
+.card p {
+
+  color: #666;
+
+  font-size: 14px;
+
+}
+
+.how {
+
+  background: #edf1e9;
+
+}
+
+.steps {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 25px;
+
+  text-align: center;
+
+}
+
+.step {
+
+  padding: 25px;
+
+  background: white;
+
+  border-radius: 10px;
+
+}
+
+.number {
+
+  font-size: 30px;
+
+  color: #c4974e;
+
+  font-weight: bold;
+
+}
+
+.manufacturers {
+
+  background: white;
+
+  text-align: center;
+
+}
+
+.contact {
+
+  background: #315b43;
+
+  color: white;
+
+  text-align: center;
+
+}
+
+.contact h2 {
+
+  color: white;
+
+}
+
+.contact p {
+
+  margin: 15px 0 25px;
+
+}
+
+footer {
+
+  background: #1d3025;
+
+  color: #ddd;
+
+  text-align: center;
+
+  padding: 25px;
+
+  font-size: 13px;
+
+}
+
+@media(max-width: 600px) {
+
+  header {
+
+    justify-content: center;
+
+    gap: 15px;
+
+  }
+
+  nav {
+
+    text-align: center;
+
+  }
+
+  nav a {
+
+    display: inline-block;
+
+    margin: 5px;
+
+  }
+
+  .hero {
+
+    min-height: 400px;
+
+    padding: 60px 7%;
+
+  }
+
+  .hero h1 {
+
+    font-size: 36px;
+
+  }
+
+  section {
+
+    padding: 45px 6%;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">Tiny Home Partner Desk</div>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#browse">Browse Homes</a>
+
+    <a href="#how">How It Works</a>
+
+    <a href="#manufacturers">Manufacturers</a>
+
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+</header>
+
+<div class="hero" id="home">
+
+  <div class="hero-content">
+
+    <h1>Find Your Dream Tiny Home</h1>
+
+    <p>
+
+      Explore tiny home possibilities and connect
+
+      with trusted manufacturers across the USA.
+
+    </p>
+
+    <a href="#browse" class="btn">Explore Tiny Homes</a>
+
+  </div>
+
+</div>
+
+<section id="browse">
+
+  <h2 class="section-title">Explore Tiny Home Styles</h2>
+
+  <p class="section-subtitle">
+
+    Discover different styles and find the right home for your lifestyle.
+
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=800&q=80" alt="Woodland tiny cabin">
+
+      <div class="card-content">
+
+        <h3>Modern Tiny Homes</h3>
+
+        <p>Explore modern and comfortable small home designs.</p>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80" alt="Cozy cabin">
+
+      <div class="card-content">
+
+        <h3>Cozy Cabin Homes</h3>
+
+        <p>Discover warm and inviting cabin-inspired living spaces.</p>
+
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80" alt="Small house surrounded by nature">
+
+      <div class="card-content">
+
+        <h3>Nature Inspired Homes</h3>
+
+        <p>Explore homes designed for a simpler lifestyle.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="how" id="how">
+
+  <h2 class="section-title">How It Works</h2>
+
+  <p class="section-subtitle">
+
+    Finding your tiny home can be simple.
+
+  </p>
+
+  <div class="steps">
+
+    <div class="step">
+
+      <div class="number">01</div>
+
+      <h3>Explore</h3>
+
+      <p>Browse different tiny home styles and possibilities.</p>
+
+    </div>
+
+    <div class="step">
+
+      <div class="number">02</div>
+
+      <h3>Choose</h3>
+
+      <p>Tell us what kind of tiny home you are looking for.</p>
+
+    </div>
+
+    <div class="step">
+
+      <div class="number">03</div>
+
+      <h3>Connect</h3>
+
+      <p>We connect interested buyers with manufacturers.</p>
+
+    </div>
+
+    <div class="step">
+
+      <div class="number">04</div>
+
+      <h3>Move Forward</h3>
+
+      <p>Discuss pricing, delivery and next steps directly with the manufacturer.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section id="manufacturers" class="manufacturers">
+
+  <h2 class="section-title">Our Manufacturer Network</h2>
+
+  <p class="section-subtitle">
+
+    We aim to connect buyers with established US tiny home manufacturers.
+
+    Official partners and verified listings will be added after approval.
+
+  </p>
+
+  <a href="#contact" class="btn">Manufacturer Partnerships</a>
+
+</section>
+
+<section id="contact" class="contact">
+
+  <h2 class="section-title">Let's Find Your Tiny Home</h2>
+
+  <p>
+
+    Have questions or interested in working with us?
+
+    Get in touch with our team.
+
+  </p>
+
+  <a class="btn" href="mailto:tinyhome.partnerships@gmail.com">
+
+    Contact Us
+
+  </a>
+
+  <p>
+
+    Email: tinyhome.partnerships@gmail.com
+
+  </p>
+
+</section>
+
+<footer>
+
+  <p>© 2026 Tiny Home Partner Desk. All Rights Reserved.</p>
+
+  <p>Connecting Tiny Home Buyers with Manufacturers Across the USA.</p>
+
+  <p>
+
+    We are an independent connection platform, not a home manufacturer.
+
+  </p>
+
+</footer>
+
+</body>
+
+</html>
